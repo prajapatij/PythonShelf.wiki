@@ -16,5 +16,5 @@ Based on AWS Glue 4.0 release notes, Spark 3.3.0 & Python 3.10 are supported ver
   > In any case, if HADOOP_HOME environment variable is required, then download winutils.exe from [Git Repo - steveloughran/winutils](https://github.com/steveloughran/winutils/tree/master/hadoop-3.0.0/bin). Place it in "<local_system_path>/hadoop-3.0.0/bin/". <local_system_path> can be any accessible windows directory but the exe must be placed in "bin" folder as mentioned. However, this is not necessary as below log message is just warning.  
    `WARN Shell: Did not find winutils.exe: java.io.FileNotFoundException: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset.`  
 
-  > Ignore below pip upgrade warning. The upgrade may corrupt you venv setup. 
+  > Ignore below pip upgrade warning. The upgrade may corrupt your venv setup.  
     `WARNING: You are using pip version 21.3.1; however, version 22.3.1 is available.You should consider upgrading via the 'python.exe -m pip install --upgrade pip' command.`
